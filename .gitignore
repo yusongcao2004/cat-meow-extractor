@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.DS_Store
+
+# Local verification
+/.verify-*/
+
+# Input recordings and generated output
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.m4a
+*.mkv
+*.flac
+*.ogg
+*.webm
+spectrogram*.png
+segments.txt
+/clips/
+/corrected-clips/
+/corrected.tsv

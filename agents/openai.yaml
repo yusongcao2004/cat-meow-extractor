@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cat Meow Extractor"
+  short_description: "Find and export candidate meow clips"
+  default_prompt: "Use $cat-meow-extractor to find possible meows in my recording and export them as MP3 clips."
