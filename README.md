@@ -1,5 +1,7 @@
 # Cat Meow Extractor
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this script to find possible meows in a recording and save each one as a mono MP3. It detects changes in the sound and adds a little time before and after each candidate. I listen to the clips and adjust their start and end times when needed.
 
 ## Requirements
